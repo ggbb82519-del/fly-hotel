@@ -58,7 +58,7 @@ export const SITE_CONFIG = {
    * 請將下方的 Telegram 帳號改為你的真實 @username（不含 @ 符號）
    * 範例：若帳號為 @fly_motel_tw，請填 'fly_motel_tw'
    */
-  telegramUsername: 'your_motel_tg',
+  telegramUsername: 'fly_above_420',
   locationHint: '420 迷幻主題車道直達｜全館 24H 無接觸 Check-in',
   addressDisplay: '台北市神秘霓虹區高空巷 420 號（預約成功後 Telegram 發送精準入口座標）',
   serviceHours: '24 小時全天候開放｜休息 3H / 過夜 12H',
